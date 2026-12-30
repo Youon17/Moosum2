@@ -1,0 +1,4 @@
+station,obs_time_utc,report_time,metar_type,temp_c,dewpoint_c,wind_dir_deg,wind_speed_kt,wind_gust_kt,visibility,altimeter_hpa,slp_hpa,precip_in,wx_string,cover,clouds,lat,lon,elev_m,raw_ob,fetched_utc
+VRMG,2026-12-30T00:00:00Z,2026-12-30T00:00:00.000Z,METAR,29,26,350,5,,6+,1011,,,,FEW,"[{""cover"":""FEW"",""base"":1800}]",-0.693,73.156,2,METAR VRMG 300000Z 35005KT 9999 FEW018TCU 29/26 Q1011 NOSIG,2026-12-30T00:42:19Z
+VRMH,2026-12-30T00:00:00Z,2026-12-30T00:00:00.000Z,METAR,28,25,360,5,,6+,1012,,,,SCT,"[{""cover"":""FEW"",""base"":1800},{""cover"":""SCT"",""base"":27000}]",6.744,73.171,1,METAR VRMH 300000Z 36005KT 9999 FEW018TCU SCT270 28/25 Q1012,2026-12-30T00:42:19Z
+VRMM,2026-12-30T00:00:00Z,2026-12-30T00:00:00.000Z,METAR,29,27,50,8,,6+,1011,,,-SHRA,FEW,"[{""cover"":""SCT"",""base"":1700},{""cover"":""FEW"",""base"":1800}]",4.192,73.529,2,"METAR VRMM 300000Z 05008KT 9999 -SHRA SCT017 FEW018CB 29/27 Q1011 CB SW,W NOSIG",2026-12-30T00:42:19Z
